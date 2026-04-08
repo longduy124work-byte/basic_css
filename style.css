@@ -1,0 +1,173 @@
+ * {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px;
+}
+
+.header {
+    width: 100%;
+}
+
+.banner-section {
+    display: flex;
+    border: 1px solid black;
+} 
+
+.logo {
+    width: 30%;
+    height: 100px;
+    border-right: 1px solid black;
+    float: left;
+}
+
+.banner {
+    width: 70%;
+    height: 100px;
+    float: left;
+}
+
+.logo, .banner  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-section {
+    display: flex;
+    border: 1px solid black;
+    margin: 20px 0px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.menu {
+    display: flex;
+    height: 20px;
+    list-style: none;
+    gap: 20px;
+
+}
+
+.menu li {
+    color: blue;
+}
+
+.menu li:not(:last-child)::after {
+    content: "|";
+    margin-left: 16px;
+}
+
+.search input {
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+
+.body {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.left {
+    display:flex;
+    flex-direction: column;
+    width: 15%;
+}
+
+.top {
+    border: 1px solid black;
+    padding: 4px 20px 20px 4px;
+    margin-bottom: 12px;    
+}
+
+.menu-vertical li {
+    list-style: none;
+}
+
+.bottom {
+    border: 1px solid black;
+    height: 200px; /*có nên set cứng giá trị như này không? */
+}
+
+.between {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+}
+
+.feature-news {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hot-news {
+    display: flex;
+    border: 1px solid black;
+    width: 500px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.news-img {
+    display: flex;
+    border: 1px solid black;
+    width: 500px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.first-line, .second-line {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.news {
+    display: flex;
+    border: 1px solid black;
+    width: 250px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 20%;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.calendar, .chart, .map {
+    border: 1px solid black;
+    padding: 12px;
+    height: 150px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    margin-top: 20px;
+    padding: 16px 20px;
+}
+
+
+
+
